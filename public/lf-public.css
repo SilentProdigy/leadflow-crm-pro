@@ -1,0 +1,273 @@
+.lf-lead-form {
+    max-width: 600px;
+    padding: 24px;
+    border: 1px solid #e5e5e5;
+    background: #ffffff;
+    border-radius: 12px;
+}
+
+.lf-field {
+    margin-bottom: 16px;
+}
+
+.lf-field label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.lf-field label span {
+    color: red;
+}
+
+.lf-field input,
+.lf-field textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+
+.lf-field textarea {
+    min-height: 120px;
+}
+
+.lf-lead-form button {
+    padding: 12px 20px;
+    border: none;
+    width: 100%;
+    background: #864213;
+    color: #ffffff;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.lf-form-message {
+    margin-top: 16px;
+}
+
+.lf-success {
+    color: green;
+    font-weight: 600;
+}
+
+.lf-error {
+    color: red;
+    font-weight: 600;
+}
+
+.lf-leads-filter-form select {
+    vertical-align: auto !important;
+}
+
+/* Dashboard Styles */
+.lf-dashboard-wrap {
+    padding-right: 20px;
+}
+
+.lf-dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.lf-dashboard-header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.lf-dashboard-header p {
+    color: #64748b;
+    margin: 0;
+}
+
+.lf-kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.lf-card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+}
+
+.lf-kpi-card {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+}
+
+.lf-kpi-card p {
+    margin: 0;
+    font-weight: 600;
+    color: #334155;
+}
+
+.lf-kpi-card h2 {
+    font-size: 28px;
+    margin: 6px 0;
+}
+
+.lf-kpi-card span {
+    font-size: 12px;
+    color: #64748b;
+}
+
+.lf-kpi-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 999px;
+    display: grid;
+    place-items: center;
+    background: #eef2ff;
+    font-size: 22px;
+}
+
+.lf-grid-main {
+    display: grid;
+    grid-template-columns: 2fr 1.1fr 1.4fr;
+    gap: 18px;
+    margin-bottom: 18px;
+}
+
+.lf-grid-secondary {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.4fr;
+    gap: 18px;
+    margin-bottom: 18px;
+}
+
+.lf-chart-large canvas {
+    min-height: 300px;
+}
+
+.lf-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.lf-card-header h2,
+.lf-card h2 {
+    font-size: 18px;
+    margin: 0;
+}
+
+.lf-card-header span,
+.lf-card-header a {
+    font-size: 13px;
+    text-decoration: none;
+    color: #2563eb;
+}
+
+.lf-progress-row {
+    margin-bottom: 16px;
+}
+
+.lf-progress-row div:first-child {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.lf-progress {
+    height: 8px;
+    background: #e5e7eb;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.lf-progress span {
+    display: block;
+    height: 100%;
+    background: #2563eb;
+    border-radius: 999px;
+}
+
+.lf-status-pill {
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    background: #e5e7eb;
+}
+
+.lf-status-new {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.lf-status-contacted {
+    background: #ede9fe;
+    color: #6d28d9;
+}
+
+.lf-status-qualified {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.lf-status-proposal_sent {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.lf-status-won {
+    background: #d1fae5;
+    color: #047857;
+}
+
+.lf-status-lost,
+.lf-status-spam {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.lf-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    padding: 20px;
+}
+
+.lf-summary-item {
+    border-right: 1px solid #e5e7eb;
+    padding-right: 20px;
+}
+
+.lf-summary-item:last-child {
+    border-right: none;
+}
+
+.lf-summary-item span {
+    display: block;
+    color: #64748b;
+    margin-bottom: 6px;
+}
+
+.lf-summary-item strong {
+    font-size: 26px;
+}
+
+@media (max-width: 1400px) {
+    .lf-kpi-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .lf-grid-main,
+    .lf-grid-secondary {
+        grid-template-columns: 1fr;
+    }
+}
