@@ -271,74 +271,72 @@
         grid-template-columns: 1fr;
     }
 }
-.lf-subscription-form{
-    max-width:700px;
-    margin:auto;
-    background:transparent;
-    border:none;
-    padding:0;
-    box-shadow:none;
+.lf-newsletter-form {
+    max-width: 700px;
+    margin: auto;
+    background: transparent;
+    border: none;
+    padding: 0;
+    box-shadow: none;
 }
 
-.lf-subscription-row{
-    display:flex;
-    align-items:stretch;
-    overflow:hidden;
-    border-radius:6px;
+.lf-newsletter-row {
+    display: flex;
+    align-items: stretch;
+    overflow: hidden;
+    border-radius: 6px;
 }
 
-.lf-subscription-row input{
-    flex:1;
-    height:56px;
-    border:1px solid #ddd;
-    border-right:none;
-    padding:0 20px;
-    font-size:15px;
-    outline:none;
-    background:#fff;
+.lf-newsletter-row input {
+    flex: 1;
+    height: 56px;
+    border: 1px solid #ddd;
+    border-right: none;
+    padding: 0 20px;
+    font-size: 15px;
+    outline: none;
+    background: #fff;
 }
 
-.lf-subscription-row button{
-    border:none;
-    min-width:220px;
-    padding:0 30px;
-    background:#7b3f1f;
-    color:#fff;
-    font-weight:600;
-    cursor:pointer;
-    transition:.3s;
+.lf-newsletter-row button {
+    border: none;
+    min-width: 260px;
+    padding: 0 30px;
+    background: #7b3f1f;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
 }
 
-.lf-subscription-row button:hover{
-    background:#5c2e16;
+.lf-newsletter-row button:hover {
+    background: #5c2e16;
 }
 
-.lf-subscription-note{
-    margin-top:12px;
-    text-align:center;
-    color:#8b8b8b;
-    font-size:13px;
+.lf-newsletter-note {
+    margin-top: 12px;
+    text-align: center;
+    color: #8b8b8b;
+    font-size: 13px;
 }
 
-.lf-subscription-form .lf-form-message{
-    margin-top:15px;
-    text-align:center;
+.lf-newsletter-form .lf-form-message {
+    margin-top: 15px;
+    text-align: center;
 }
 
-@media(max-width:768px){
-
-    .lf-subscription-row{
-        flex-direction:column;
+@media(max-width: 768px) {
+    .lf-newsletter-row {
+        flex-direction: column;
     }
 
-    .lf-subscription-row input{
-        border-right:1px solid #ddd;
-        border-bottom:none;
+    .lf-newsletter-row input {
+        border-right: 1px solid #ddd;
+        border-bottom: none;
     }
 
-    .lf-subscription-row button{
-        width:100%;
-        height:56px;
+    .lf-newsletter-row button {
+        width: 100%;
+        height: 56px;
     }
-
 }
