@@ -58,6 +58,44 @@ class LF_Forms {
 
         $fields = json_decode($form->fields, true);
 
+        if ($form->form_type === 'subscription') {
+            ob_start();
+            ?>
+
+            <form class="lf-lead-form lf-subscription-form"
+                data-form-id="<?php echo esc_attr($form_id); ?>">
+
+                <input type="hidden"
+                    name="form_id"
+                    value="<?php echo esc_attr($form_id); ?>">
+
+                <div class="lf-subscription-row">
+
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="Your email"
+                        required
+                    >
+
+                    <button type="submit">
+                        Subscribe
+                    </button>
+
+                </div>
+
+                <p class="lf-subscription-note">
+                    Occasional letters. No noise.
+                </p>
+
+                <div class="lf-form-message"></div>
+
+            </form>
+
+            <?php
+            return ob_get_clean();
+        }
+
         ob_start();
         ?>
 
