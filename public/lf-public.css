@@ -355,20 +355,34 @@
 
 @media(max-width:768px){
 
+    .lf-newsletter-form{
+        max-width:100%;
+        padding:0 20px !important;
+    }
+
     .lf-newsletter-row{
         flex-direction:column;
-        gap:10px;
+        gap:8px;
     }
 
     .lf-newsletter-row input[type="email"]{
-        border-radius:6px !important;
-        border-right:1px solid #ddd !important;
+        height:48px;
+        border:1px solid #ddd !important;
+        border-radius:8px !important;
+        font-size:16px;
     }
 
     .lf-newsletter-row button{
         width:100%;
         min-width:100%;
-        border-radius:6px !important;
+        height:54px;
+        border-radius:8px !important;
+        font-size:16px;
     }
 
+    .lf-newsletter-note{
+        margin-top:10px;
+        font-size:14px;
+        line-height:1.4;
+    }
 }
