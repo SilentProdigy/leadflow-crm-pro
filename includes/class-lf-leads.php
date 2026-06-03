@@ -20,6 +20,17 @@ class LF_Leads {
 
         $form_id = isset($_POST['form_id']) ? intval($_POST['form_id']) : 0;
 
+        $forms_table = $wpdb->prefix . 'lf_forms';
+
+        $form_type = $wpdb->get_var(
+            $wpdb->prepare(
+                "SELECT form_type FROM $forms_table WHERE id = %d",
+                $form_id
+            )
+        );
+
+        $form_type = $form_type ?: 'lead';
+
         $name = isset($_POST['name']) ? sanitize_text_field($_POST['name']) : '';
         $email = isset($_POST['email']) ? sanitize_email($_POST['email']) : '';
         $phone = isset($_POST['phone']) ? sanitize_text_field($_POST['phone']) : '';
@@ -39,10 +50,22 @@ class LF_Leads {
         $operating_system = isset($_POST['operating_system']) ? sanitize_text_field($_POST['operating_system']) : '';
         $session_id = isset($_POST['session_id']) ? sanitize_text_field($_POST['session_id']) : '';
 
-        if (empty($name) || empty($email)) {
-            wp_send_json_error([
-                'message' => 'Name and email are required.',
-            ]);
+        if ($form_type === 'newsletter') {
+            if (empty($email)) {
+                wp_send_json_error([
+                    'message' => 'Email address is required.',
+                ]);
+            }
+
+            if (empty($name)) {
+                $name = 'Newsletter Subscriber';
+            }
+        } else {
+            if (empty($name) || empty($email)) {
+                wp_send_json_error([
+                    'message' => 'Name and email are required.',
+                ]);
+            }
         }
 
         $raw_data = [];

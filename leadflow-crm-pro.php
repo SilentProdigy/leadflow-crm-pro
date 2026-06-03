@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LeadFlow CRM Pro
  * Description: Premium WordPress lead tracker with forms, lead listing, and attribution tracking.
- * Version: 2.1.0
+ * Version: 2.4.0
  * Author: Anthony Mark Lopez
  * Text Domain: leadflow-crm-pro
  */

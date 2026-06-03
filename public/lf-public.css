@@ -271,72 +271,104 @@
         grid-template-columns: 1fr;
     }
 }
-.lf-newsletter-form {
-    max-width: 700px;
-    margin: auto;
-    background: transparent;
-    border: none;
-    padding: 0;
-    box-shadow: none;
+
+/* Newsletter Form */
+/* Newsletter Form */
+
+.lf-newsletter-form{
+    width:100%;
+    max-width:900px;
+    margin:auto;
+    padding:0 !important;
+    background:transparent !important;
+    border:none !important;
+    box-shadow:none !important;
 }
 
-.lf-newsletter-row {
-    display: flex;
-    align-items: stretch;
-    overflow: hidden;
-    border-radius: 6px;
+.lf-newsletter-row{
+    display:flex;
+    align-items:stretch;
+    width:100%;
+    gap:0;
 }
 
-.lf-newsletter-row input {
-    flex: 1;
-    height: 56px;
-    border: 1px solid #ddd;
-    border-right: none;
-    padding: 0 20px;
-    font-size: 15px;
-    outline: none;
-    background: #fff;
+.lf-newsletter-row input[type="email"]{
+    flex:1 !important;
+    min-width:0 !important;
+    width:100% !important;
+
+    height:58px;
+    margin:0 !important;
+    padding:0 20px;
+
+    border:1px solid #ddd !important;
+    border-right:none !important;
+    border-radius:6px 0 0 6px !important;
+
+    background:#fff;
+    font-size:15px;
+    outline:none;
+    box-sizing:border-box;
 }
 
-.lf-newsletter-row button {
-    border: none;
-    min-width: 260px;
-    padding: 0 30px;
-    background: #7b3f1f;
-    color: #fff;
-    font-weight: 600;
-    cursor: pointer;
-    transition: .3s;
+.lf-newsletter-row button{
+    flex-shrink:0;
+
+    min-width:260px;
+    height:58px;
+
+    padding:0 30px;
+    margin:0 !important;
+
+    background:#84451f !important;
+    color:#fff !important;
+
+    border:none !important;
+    border-radius:0 6px 6px 0 !important;
+
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+
+    transition:.3s;
+
+    width: auto;
 }
 
-.lf-newsletter-row button:hover {
-    background: #5c2e16;
+.lf-newsletter-row button:hover{
+    background:#693617 !important;
 }
 
-.lf-newsletter-note {
-    margin-top: 12px;
-    text-align: center;
-    color: #8b8b8b;
-    font-size: 13px;
+.lf-newsletter-note{
+    margin-top:16px;
+    text-align:center;
+    color:#7f7f7f;
+    font-size:14px;
 }
 
-.lf-newsletter-form .lf-form-message {
-    margin-top: 15px;
-    text-align: center;
+.lf-newsletter-form .lf-form-message{
+    margin-top:12px;
+    text-align:center;
 }
 
-@media(max-width: 768px) {
-    .lf-newsletter-row {
-        flex-direction: column;
+/* Mobile */
+
+@media(max-width:768px){
+
+    .lf-newsletter-row{
+        flex-direction:column;
+        gap:10px;
     }
 
-    .lf-newsletter-row input {
-        border-right: 1px solid #ddd;
-        border-bottom: none;
+    .lf-newsletter-row input[type="email"]{
+        border-radius:6px !important;
+        border-right:1px solid #ddd !important;
     }
 
-    .lf-newsletter-row button {
-        width: 100%;
-        height: 56px;
+    .lf-newsletter-row button{
+        width:100%;
+        min-width:100%;
+        border-radius:6px !important;
     }
+
 }
